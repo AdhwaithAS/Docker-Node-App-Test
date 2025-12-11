@@ -59,13 +59,13 @@ Access it at 👉 [http://localhost:3000](http://localhost:3000)
 ### 1. Build the image
 
 ```bash
-docker build -t adhwaithas/docker-node-test-app
+docker build -t your-username/docker-node-test-app
 ```
 
 ### 2. Run the container
 
 ```bash
-docker run -p 3001:3001 adhwaithas/node-app-test
+docker run -p 3001:3001 your-username/node-app-test
 ```
 
 Now visit: [http://localhost:3000](http://localhost:3000)
@@ -77,11 +77,11 @@ Now visit: [http://localhost:3000](http://localhost:3000)
 You can directly pull the pre-built image from Docker Hub:
 
 ```bash
-docker pull adhwaithas/docker-node-test-app
+docker pull your-username/docker-node-test-app
 ```
 
 🔗 **Docker Hub Link:**
-[https://hub.docker.com/r/adhwaithas/node-app-test](https://hub.docker.com/repository/docker/adhwaithas/docker-node-test-app)
+[https://hub.docker.com/r/your-username/node-app-test](https://hub.docker.com/repository/docker/your-username/docker-node-test-app)
 
 
 ## 👨‍💻 Author
