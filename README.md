@@ -50,7 +50,7 @@ Run locally:
 npm start
 ```
 
-Access it at 👉 [http://localhost:3000](http://localhost:3000)
+Access it at 👉 [http://localhost:3001](http://localhost:3001)
 
 ---
 
@@ -68,7 +68,7 @@ docker build -t your-username/docker-node-test-app
 docker run -p 3001:3001 your-username/node-app-test
 ```
 
-Now visit: [http://localhost:3000](http://localhost:3000)
+Now visit: [http://localhost:3001](http://localhost:3001)
 
 ---
 
